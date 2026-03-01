@@ -130,7 +130,11 @@ Contributions welcome! Some ideas:
 
 ## Disclaimer
 
-This tool is for flight planning assistance only. Always verify all calculations independently before flight. The pilot in command is ultimately responsible for the accuracy of their flight plan. This is not a substitute for proper flight planning training or FAA-approved tools.
+**This tool is for educational and study purposes only.** I built it as a learning project while studying for my private pilot certificate and am sharing it as open source for others who may find it useful. It is provided as-is, with no guarantees that the calculations are accurate.
+
+**Do not rely on this tool for actual flight planning without independently verifying every calculation.** All headings, wind corrections, groundspeed, ETE, and fuel figures must be double-checked by the pilot using approved methods before any flight. The pilot in command is solely responsible for the accuracy and completeness of their flight plan.
+
+This is not a substitute for proper flight planning training, a certified flight instructor's guidance, or FAA-approved tools. Use at your own risk.
 
 ## License
 
