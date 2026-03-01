@@ -1,0 +1,23 @@
+{
+  "skill_name": "vfr-flight-plan",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Create a VFR flight plan from KRHV to KKIC. Aircraft is N2316T, a Cessna 172, TAS 108 kts, burns 10 GPH, deviation is 0. Route: KRHV direct E16, then GILROY, SAN JUAN BAUTISTA, KSNS (checkpoint), SOLEDAD, GREENFIELD, KKIC. Magnetic variation is -13. Cruise altitude 5,500 MSL. Winds at altitude are 225/13, surface winds 250/9. Temperature at altitude +10C. Fuel on board is 53 gallons. 2 people on board, aircraft is white and blue. Departure time 0300Z. Alternate is KSNS. Here are the leg distances: KRHV to TOC 13.2nm, TOC to E16 5.3nm, E16 to GILROY 4.7nm, GILROY to SAN JUAN B. 9.8nm, SAN JUAN B. to KSNS 11.4nm, KSNS to SOLEDAD 19.7nm, SOLEDAD to GREENFIELD 7.4nm, GREENFIELD to KKIC 8.1nm. True courses: 145, 145, 163, 171, 197, 137, 147, 133. Climb TAS is 74kts, descent TAS 75kts.",
+      "expected_output": "A filled PDF flight plan matching the KRHV-KKIC route we already built, with all 8 legs, correct headings, terminal info for KRHV and KKIC, and Page 2 FAA flight plan.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "I need a flight plan from KPAO (Palo Alto) to KMRY (Monterey). Aircraft N5412G, Cessna 182, TAS 140 kts, 14 GPH, deviation 0. Direct route with checkpoints: KPAO, SUNOL PASS, KSNS, KMRY. Magnetic variation -13. Cruise altitude 4,500. Winds 200/10 at altitude, surface 180/6. Temp at altitude +12C. Fuel on board 60 gallons, 1 person aboard, white/red aircraft. Departure 1800Z. No alternate. Distances: KPAO to SUNOL PASS 15nm, SUNOL PASS to KSNS 32nm, KSNS to KMRY 18nm. True courses: 160, 155, 190. Climb TAS 90kts.",
+      "expected_output": "A filled PDF with 3 legs (plus possible descent leg), terminal info for KPAO and KMRY, correct wind corrections and headings, and Page 2 with FAA fields filled appropriately.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Make me a VFR flight plan. Going from KSQL (San Carlos) to KSBP (San Luis Obispo). My plane is N789AB, a Piper Cherokee PA-28, TAS 120 kts cruise, 10 GPH, deviation +2. Route via KSNS and KPRB (Paso Robles). Variation -13 for the whole route. Altitude 6,500. Winds aloft 250/18 at altitude, surface 230/8. Temp +8C. I have 48 gallons fuel, flying solo. Blue/white plane. Want to depart at 2100Z. Alternate KPRB. Leg distances: KSQL to KSNS 55nm (TC 155), KSNS to KPRB 65nm (TC 145), KPRB to KSBP 28nm (TC 160). Climb TAS 85kts, descent TAS 80kts.",
+      "expected_output": "A filled PDF with 3-4 legs depending on TOC/descent handling, correct wind corrections for higher wind speeds, terminal info for KSQL and KSBP, and Page 2. Note the +2 deviation should show in the DEV sub-row and affect compass heading.",
+      "files": []
+    }
+  ]
+}
