@@ -19,25 +19,24 @@ It also handles airspace considerations (Class B/C avoidance for student pilots)
 
 ### As a Claude Skill
 
-Build the `.skill` file from source (see below), then install it in Claude Desktop:
+A pre-built `.skill` file is included in the [`release/`](release/) directory:
 
-1. Open Claude Desktop
-2. Drag the `.skill` file into a conversation, or install it via the skills manager
+1. Download [`release/vfr-flight-plan.skill`](release/vfr-flight-plan.skill)
+2. Open Claude Desktop
+3. Drag the `.skill` file into a conversation, or install it via the skills manager
 
 ### From Source
 
-If you want to modify the skill or build it yourself:
+If you want to modify the skill and rebuild it:
 
 ```bash
 git clone https://github.com/guilhermechapiewski/vfr-flight-plan.git
-```
-
-To package it into a `.skill` file, use the [skill-creator](https://github.com/anthropics/claude-code) packaging tool, or simply zip the contents:
-
-```bash
 cd vfr-flight-plan
-zip -r ../vfr-flight-plan.skill SKILL.md scripts/ references/ assets/ -x "assets/sample-output.png"
+# edit SKILL.md, scripts, etc.
+make release
 ```
+
+This creates `release/vfr-flight-plan.skill`, which you can then drag into Claude Desktop.
 
 ## Usage
 
@@ -67,6 +66,7 @@ The skill will ask for any missing details, fetch weather, compute everything, a
 vfr-flight-plan/
 ├── README.md                           # This file
 ├── LICENSE                             # MIT License
+├── Makefile                            # Run "make release" to build .skill file
 ├── SKILL.md                            # Claude skill definition (the brain)
 ├── assets/
 │   └── Flight-Plan-Form-2004.pdf       # Blank ASA Flight Planner form
@@ -74,8 +74,10 @@ vfr-flight-plan/
 │   └── build_overlay_template.py       # PDF overlay generation template
 ├── references/
 │   └── asa-form-grid.md                # Precise grid coordinates for the ASA form
-└── evals/
-    └── evals.json                      # Test cases for skill evaluation
+├── evals/
+│   └── evals.json                      # Test cases for skill evaluation
+└── release/
+    └── vfr-flight-plan.skill           # Pre-built skill file (ready to install)
 ```
 
 ### File Descriptions

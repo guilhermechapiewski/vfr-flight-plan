@@ -7,8 +7,11 @@ dist/
 build/
 
 # Generated outputs
-*.skill
 verify/
+
+# Skill files (except the release copy)
+*.skill
+!release/vfr-flight-plan.skill
 
 # OS
 .DS_Store
