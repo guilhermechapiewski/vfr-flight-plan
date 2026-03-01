@@ -29,7 +29,7 @@ Build the `.skill` file from source (see below), then install it in Claude Deskt
 If you want to modify the skill or build it yourself:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/vfr-flight-plan.git
+git clone https://github.com/guilhermechapiewski/vfr-flight-plan.git
 ```
 
 To package it into a `.skill` file, use the [skill-creator](https://github.com/anthropics/claude-code) packaging tool, or simply zip the contents:
